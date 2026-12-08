@@ -1,4 +1,4 @@
-# QueryPilot — natural-language SQL analytics
+# QueryPilot - natural-language SQL analytics
 
 > **Status: IN PROGRESS / MVP.** Early working prototype, not a finished product. The core loop works: ask → SQL → results. Not built yet: auth, query history, charting, multi-database support. That's the roadmap, not the README.
 
@@ -12,7 +12,7 @@ question ──▶ Gemini (with live schema) ──▶ SQL ──▶ guardrails 
 ```
 
 **Guardrails (enforced in code, not cosmetic):**
-- Only `SELECT` / `WITH` queries are accepted — validated after stripping SQL comments
+- Only `SELECT` / `WITH` queries are accepted - validated after stripping SQL comments
 - Forbidden keywords rejected anywhere in the query (including CTEs/subqueries):
   `INSERT UPDATE DELETE DROP ALTER CREATE TRUNCATE GRANT REVOKE COPY VACUUM …`
 - Single statement only (stacked queries rejected)
